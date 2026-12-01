@@ -17,3 +17,6 @@ def chunk_document(text, chunk_size, overlap):
             break
 
     return chunks
+    print (chunks)
+    
+    
